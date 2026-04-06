@@ -1,5 +1,8 @@
 const jwt = require('jsonwebtoken');
 
+// JWT Authentication and Role-Based Access Control Middleware
+// Implements secure token verification and role-based permissions
+
 const authenticateToken = (req, res, next) => {
   const authHeader = req.headers['authorization'];
   const token = authHeader && authHeader.split(' ')[1];
