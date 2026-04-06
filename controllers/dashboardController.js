@@ -1,6 +1,9 @@
 const recordService = require('../services/recordService');
 const { authorizeRoles } = require('../middleware/auth');
 
+// Dashboard Controller
+// Provides analytics APIs for financial summaries, category totals, monthly trends
+
 const getSummary = [
   authorizeRoles('ADMIN', 'ANALYST', 'VIEWER'),
   async (req, res) => {
