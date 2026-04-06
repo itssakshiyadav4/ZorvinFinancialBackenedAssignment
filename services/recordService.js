@@ -1,5 +1,8 @@
 const prisma = require('../config/database');
 
+// Financial Records Service
+// Implements CRUD operations, filtering, pagination, and soft delete functionality
+
 const createRecord = async (recordData, userId) => {
   return prisma.financialRecord.create({
     data: {
