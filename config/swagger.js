@@ -1,6 +1,9 @@
 const swaggerJSDoc = require('swagger-jsdoc');
 const swaggerUi = require('swagger-ui-express');
 
+// Swagger Configuration
+// Sets up OpenAPI documentation and Swagger UI for API testing
+
 const options = {
   definition: {
     openapi: '3.0.0',
